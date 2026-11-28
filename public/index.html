@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <title>EvalSentinel — Telegraph Track 2 Evaluator Studio</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="notranslate">
+  <header class="topbar">
+    <div class="brand">
+      <div class="badge-dot"></div>
+      <div>
+        <h1>EvalSentinel</h1>
+        <p class="subtitle">Telegraph Protocol Season II · Track 2 Evaluators · Multi-Mission EvalPool Quorum &amp; MiniCheck lora-v2 Studio</p>
+      </div>
+    </div>
+    <div class="header-pills">
+      <span class="pill pill-net" id="net-pill">Telegraph Sepolia Devnode</span>
+      <span class="pill pill-epoch" id="epoch-pill">Epoch --</span>
+      <button class="btn-secondary" id="refresh-live-btn">Live Refresh Devnode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid" id="kpi-grid">
+      <div class="kpi-card accent-emerald">
+        <div class="kpi-label">Quorums Unblocked (2/3 &rarr; 3/3)</div>
+        <div class="kpi-value" id="kpi-unblocked">--</div>
+        <div class="kpi-sub" id="kpi-missions">Loading live devnode audit...</div>
+      </div>
+      <div class="kpi-card accent-sky">
+        <div class="kpi-label">Admitted EvalPool Rows</div>
+        <div class="kpi-value" id="kpi-rows">--</div>
+        <div class="kpi-sub" id="kpi-rejection">0% rejection · gas-sponsored</div>
+      </div>
+      <div class="kpi-card accent-violet">
+        <div class="kpi-label">MiniCheck lora-v2 Adapter</div>
+        <div class="kpi-value" id="kpi-adapter-acc">--</div>
+        <div class="kpi-sub" id="kpi-adapter-sub">MEDIA_FORENSIC_VERIFY vs Base MiniCheck</div>
+      </div>
+      <div class="kpi-card accent-amber">
+        <div class="kpi-label">Live Miner Probes (Testnet Escrow)</div>
+        <div class="kpi-value" id="kpi-probes">--</div>
+        <div class="kpi-sub" id="kpi-spend">Budget-guarded · $0.00 private-row leak</div>
+      </div>
+    </section>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="evalpools">1. EvalPool Quorum Radar (136 Intents)</button>
+      <button class="tab" data-tab="adapter">2. MiniCheck lora-v2 Adapter &amp; Baseline</button>
+      <button class="tab" data-tab="linter">3. Anti-Shortcut Quality Gate Linter</button>
+      <button class="tab" data-tab="miners">4. Live Miner Discrimination Probes</button>
+    </nav>
+
+    <section class="panel active" id="tab-evalpools">
+      <div class="panel-head">
+        <div>
+          <h2>Multi-Mission EvalPool Contributions &amp; Quorum Unblocks</h2>
+          <p class="muted">Verified directly against public <code>devnode.telegraphprotocol.com</code> · Submitter <code id="submitter-addr">0xcb5be94b047cadbb50f1db54e5b7938be50d5e6a</code> · Private EvalPool rows are never exposed publicly.</p>
+        </div>
+        <div class="mission-chips" id="mission-chips"></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Canonical Intent</th>
+              <th>Class</th>
+              <th>Commercial Missions</th>
+              <th>Active Miners</th>
+              <th>Our Admitted Rows</th>
+              <th>Attested</th>
+              <th>Submitter Quorum</th>
+              <th>Truth Sources</th>
+            </tr>
+          </thead>
+          <tbody id="contrib-tbody">
+            <tr><td colspan="8" class="muted">Loading live devnode audit...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="tab-adapter">
+      <div class="panel-head">
+        <div>
+          <h2>MEDIA_FORENSIC_VERIFY — MiniCheck-DeBERTa-v3-Large (lora-v2) Evaluator Adapter</h2>
+          <p class="muted">Trained on strictly symmetric counterfactual media-forensics pairs (0% length shortcut, 0% leak, 0% private EvalPool overlap) and compared fairly against the unmodified MiniCheck foundation baseline.</p>
+        </div>
+      </div>
+      <div class="split-grid" id="adapter-details">
+        <div class="card"><p class="muted">Loading adapter benchmark evidence...</p></div>
+      </div>
+    </section>
+
+    <section class="panel" id="tab-linter">
+      <div class="panel-head">
+        <div>
+          <h2>Interactive evalpool-quality-v1 &amp; Anti-Shortcut Gate Linter</h2>
+          <p class="muted">Checks JSONL schema, attested HTTPS provenance, length-bias shortcut (&le;65%), prompt-blind bag-of-words surface probe (&le;65%), Jaccard near-duplicates, and <code>truth_source</code> safety.</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn-secondary" id="load-clean-btn">Load Symmetric Public Sample</button>
+          <button class="btn-secondary" id="load-biased-btn">Load Biased Failure Sample</button>
+          <button class="btn-primary" id="run-lint-btn">Run Quality Gate</button>
+        </div>
+      </div>
+      <div class="linter-grid">
+        <textarea id="jsonl-input" rows="12" placeholder='Paste JSONL preference pairs or truth_source rows here...'></textarea>
+        <div class="card" id="lint-output">
+          <h3>Gate Verdict</h3>
+          <p class="muted">Click "Load Symmetric Public Sample" or "Load Biased Failure Sample", then click "Run Quality Gate".</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="tab-miners">
+      <div class="panel-head">
+        <div>
+          <h2>Live Telegraph Miner Baseline Discrimination Probes</h2>
+          <p class="muted">Authentic Sepolia testnet Escrow probes using public synthetic trap inputs (separate from private EvalPool rows), plus live budget-guard failure test.</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn-secondary" id="run-budget-guard-btn">Run Budget-Guard Failure Test ($0.005 Cap)</button>
+        </div>
+      </div>
+      <div id="budget-guard-banner" class="banner hidden"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Probe / Intent</th>
+              <th>Mission</th>
+              <th>Status</th>
+              <th>Miner</th>
+              <th>Latency</th>
+              <th>Cost</th>
+              <th>Receipt</th>
+              <th>Discrimination Finding</th>
+            </tr>
+          </thead>
+          <tbody id="miner-tbody">
+            <tr><td colspan="8" class="muted">Loading live miner probe evidence...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>EvalSentinel v1.0.0 · Telegraph Protocol Hackathon Season II (Track 2: Evaluators) · Testnet &amp; Public-Safe Evidence Only</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
