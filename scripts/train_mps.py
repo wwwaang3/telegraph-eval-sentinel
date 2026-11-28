@@ -1,19 +1,18 @@
-#!/usr/bin/env python3
-"""
-Thin wrapper around telegraph-wasm-baseline float_runtime.train_adapter that enables
-Apple Silicon Metal (MPS) acceleration when CUDA is unavailable, keeping 100% identical
-model architecture, RenderForJudgment template, LoRA config, dataset gate, and evaluation gate.
-Run from inside a cloned telegraph-wasm-baseline directory (or set TELEGRAPH_KIT_DIR).
-"""
-import os, sys
-kit_dir = os.environ.get("TELEGRAPH_KIT_DIR", os.getcwd())
-if kit_dir not in sys.path:
-    sys.path.insert(0, kit_dir)
+"""Thin wrapper around telegraph-wasm-baseline float_runtime.train_adapter that enables
+Apple Silicon MPS acceleration when CUDA is unavailable, keeping 100% identical model
+architecture, RenderForJudgment template, LoRA config, dataset gate, and evaluation gate."""
+import sys, os, logging
+from pathlib import Path
+
+BASELINE_DIR = os.environ.get(
+    "TELEGRAPH_BASELINE_DIR",
+    str(Path(__file__).resolve().parents[2] / "telegraph-wasm-baseline"),
+)
+sys.path.insert(0, BASELINE_DIR)
 import torch
 from float_runtime import train_adapter as ta
 
 _orig_pick = ta.pick_device
-
 def _pick_with_mps():
     if torch.cuda.is_available():
         return _orig_pick()
