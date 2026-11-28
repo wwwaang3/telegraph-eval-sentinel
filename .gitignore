@@ -1,0 +1,6 @@
+.env
+node_modules/
+runs/
+*.log
+.DS_Store
+private-evalpool/

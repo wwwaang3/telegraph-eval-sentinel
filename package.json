@@ -1,0 +1,16 @@
+{
+  "name": "telegraph-eval-sentinel",
+  "version": "1.0.0",
+  "description": "EvalSentinel — Telegraph Protocol Track 2 Evaluator Suite: 136-Intent EvalPool Quorum Auditor, Anti-Shortcut Dataset Quality Gate, Live Miner Discrimination Benchmarker, and MiniCheck-DeBERTa-v3-Large (lora-v2) Media Forensics Evaluator Adapter.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/evalsentinel.test.js",
+    "audit-pools": "node src/cli.js audit-pools",
+    "validate": "node src/cli.js validate adapter_data/test.jsonl",
+    "benchmark": "node src/cli.js benchmark --mode fixture",
+    "benchmark:live": "node src/cli.js benchmark --mode live"
+  },
+  "keywords": ["telegraph-protocol", "anjoman", "evaluators", "evalpool", "lora-v2", "minicheck", "x402"],
+  "license": "MIT"
+}
