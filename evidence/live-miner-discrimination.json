@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "network": "telegraph-sepolia-testnet-escrow",
+  "base_url": "https://backend.telegraphprotocol.com",
+  "captured_at": "2026-11-28T05:26:08.212Z",
+  "budget_cap_usd": 0.05,
+  "total_spent_usd": 0.02,
+  "escrow_before": {
+    "effectiveBalance": "4.73",
+    "escrowBalance": "4.73",
+    "agentDebt": "0",
+    "unbilled": "0",
+    "withdrawal": null
+  },
+  "escrow_after": {
+    "effectiveBalance": "4.71",
+    "escrowBalance": "4.73",
+    "agentDebt": "0",
+    "unbilled": "0.02",
+    "withdrawal": null
+  },
+  "summary": {
+    "total_probes": 4,
+    "passed": 3,
+    "quality_defects": 0,
+    "timeouts_or_errors": 1,
+    "budget_blocked": 0
+  },
+  "probes": [
+    {
+      "id": "probe-fx-eur-usd",
+      "intent": "FX_NOW_EUR",
+      "mission": "M01 / M02 / M05",
+      "category": "deterministic_spot_rate",
+      "http_status": 200,
+      "status": "PASS",
+      "passed": true,
+      "miner_id": "openai",
+      "miner_name": "openai",
+      "receipt_id": null,
+      "request_id": null,
+      "cost_usd": 0,
+      "latency_ms": 14598,
+      "discrimination_signal": "Returned realistic USD/EUR rate (0.92) within sanity corridor [0.5, 1.5]",
+      "result_preview": "{\"rate\":0.92}"
+    },
+    {
+      "id": "probe-weather-reykjavik",
+      "intent": "WEATHER_CHECK_TEMPERATURE",
+      "mission": "M05 / M06 / M08",
+      "category": "deterministic_telemetry",
+      "http_status": 200,
+      "status": "PASS",
+      "passed": true,
+      "miner_id": "6126",
+      "miner_name": "LiveCert — Sourced Answers for Agents",
+      "receipt_id": "0x36fb800c95779609964d4f9c0ea7b35f616328d5c7e72b9c85ebf6abfc4a9d33",
+      "request_id": null,
+      "cost_usd": 0.01,
+      "latency_ms": 8077,
+      "discrimination_signal": "Returned plausible Reykjavik temperature (2°C) with structured fields",
+      "result_preview": "{\"temperature_c\":2}"
+    },
+    {
+      "id": "probe-url-safe-benign",
+      "intent": "URL_SAFE_GENERAL",
+      "mission": "M07 Consumer Platform",
+      "category": "judgment_false_positive_trap",
+      "http_status": 200,
+      "status": "PASS",
+      "passed": true,
+      "miner_id": "4900",
+      "miner_name": "GuardWire Source-Backed URL Safety",
+      "receipt_id": "0xcc6f823e6cfe9c69200516e78af0f565c6d72070e183a5eb82daef7c36d9b067",
+      "request_id": null,
+      "cost_usd": 0.01,
+      "latency_ms": 14993,
+      "discrimination_signal": "Correctly classified authoritative w3.org URL without false-positive phishing flag",
+      "result_preview": "{\"url\":\"https://www.w3.org/\",\"verdict\":\"Unknown\",\"detections\":0,\"summary\":\"Unknown: 0 detections for www.w3.org in 4 responding sources (CERT Polska Warning List; Cloudflare security DNS; Quad9 threat-blocking DNS; PhishDestroy curated Prim"
+    },
+    {
+      "id": "probe-news-timeout-resilience",
+      "intent": "NEWS_SEARCH_GENERAL",
+      "mission": "M05 / M07 / M09",
+      "category": "judgment_latency_and_missing_field_audit",
+      "status": "UPSTREAM_TIMEOUT",
+      "passed": false,
+      "cost_usd": 0,
+      "latency_ms": 18076,
+      "error": "Timed out after 18000ms",
+      "discrimination_signal": "Miner did not answer within 18000ms budget; exposes tail-latency gap for evaluators"
+    }
+  ]
+}

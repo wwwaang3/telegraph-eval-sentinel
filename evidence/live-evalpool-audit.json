@@ -1,0 +1,805 @@
+{
+  "captured_at": "2026-11-28T05:24:57.361Z",
+  "network": "telegraph-sepolia-devnode",
+  "base_url": "https://devnode.telegraphprotocol.com",
+  "current_epoch": 70,
+  "submitter": "0xcb5be94b047cadbb50f1db54e5b7938be50d5e6a",
+  "summary": {
+    "total_canonical_intents": 136,
+    "by_class": {
+      "judgment": 124,
+      "deterministic": 8,
+      "hybrid": 4
+    },
+    "active_adapter_champions": 7,
+    "custom_judgment_adapters_active": 0,
+    "my_total_rows": 119,
+    "my_admitted_rows": 119,
+    "my_rejected_rows": 0,
+    "my_attested_rows": 84,
+    "my_contributed_pools": 18,
+    "quorums_unblocked_to_3_of_3": 15,
+    "distinct_missions_enabled": 14,
+    "remaining_2_of_3_blockers": 10
+  },
+  "distinct_missions_covered": [
+    "Cross-Mission Fraud & Geo",
+    "Cross-Mission Security",
+    "M01 Exchange",
+    "M02 Stablecoin",
+    "M05 Conflict Intelligence",
+    "M06 Resources & Agriculture",
+    "M07 Consumer Platform",
+    "M08 Commodities",
+    "M09 Personal Agent",
+    "M10 Model Economy",
+    "M11 Autonomous Systems",
+    "M12 Mining & Power",
+    "M14 Web3 & DeFi",
+    "M15 Consumer Automation"
+  ],
+  "active_adapter_champions": [
+    {
+      "family": "CRYPTO_PRICE",
+      "registration_id": 146,
+      "eval_score": 1
+    },
+    {
+      "family": "CURRENCY_EXCHANGE",
+      "registration_id": 147,
+      "eval_score": 1
+    },
+    {
+      "family": "FX_NOW",
+      "registration_id": 148,
+      "eval_score": 1
+    },
+    {
+      "family": "GENERIC",
+      "registration_id": 900112,
+      "eval_score": null
+    },
+    {
+      "family": "SSL_VERIFICATION",
+      "registration_id": 145,
+      "eval_score": 1
+    },
+    {
+      "family": "STOCK_PRICE",
+      "registration_id": 149,
+      "eval_score": 1
+    },
+    {
+      "family": "WEATHER_CHECK",
+      "registration_id": 150,
+      "eval_score": 1
+    }
+  ],
+  "our_contributions": [
+    {
+      "intent_id": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+      "family": "CROSS_CHAIN_STATE_VERIFY",
+      "class": "judgment",
+      "miner_count": 30,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 180,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M01 Exchange",
+        "M02 Stablecoin",
+        "M14 Web3 & DeFi"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+      "family": "DATACENTER_TELEMETRY_VERIFY",
+      "class": "judgment",
+      "miner_count": 15,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 227,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M12 Mining & Power"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "IP_GEOLOCATION_GENERAL",
+      "family": "IP_GEOLOCATION",
+      "class": "judgment",
+      "miner_count": 18,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 26,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "Cross-Mission Fraud & Geo"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "MALWARE_DETECTION_HASH",
+      "family": "MALWARE_DETECTION",
+      "class": "hybrid",
+      "miner_count": 18,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 206,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": true,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 7,
+        "admitted": 0,
+        "eligible": 7,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "Cross-Mission Security"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "MEDIA_FORENSIC_VERIFY_GENERAL",
+      "family": "MEDIA_FORENSIC_VERIFY",
+      "class": "judgment",
+      "miner_count": 19,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 207,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 8,
+        "admitted": 0,
+        "eligible": 8,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M05 Conflict Intelligence"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "PAYMENT_METHOD_VERIFY_GENERAL",
+      "family": "PAYMENT_METHOD_VERIFY",
+      "class": "judgment",
+      "miner_count": 23,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 137,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 12,
+        "admitted": 0,
+        "eligible": 12,
+        "rejected": 0,
+        "attested": 12
+      },
+      "missions": [
+        "M07 Consumer Platform",
+        "M15 Consumer Automation"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "PORT_SCAN_AUDIT_GENERAL",
+      "family": "PORT_SCAN_AUDIT",
+      "class": "judgment",
+      "miner_count": 16,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 14,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "Cross-Mission Security"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "REGRESSION_VERIFY_GENERAL",
+      "family": "REGRESSION_VERIFY",
+      "class": "judgment",
+      "miner_count": 21,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 246,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M10 Model Economy",
+        "M11 Autonomous Systems"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "family": "RESEARCH_SYNTHESIS",
+      "class": "judgment",
+      "miner_count": 20,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 230,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M09 Personal Agent",
+        "M10 Model Economy"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+      "family": "SATELLITE_IMAGERY_ANALYSIS",
+      "class": "judgment",
+      "miner_count": 16,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 238,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 8,
+        "admitted": 0,
+        "eligible": 8,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M05 Conflict Intelligence"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "SHIPMENT_DELAY_RISK_GENERAL",
+      "family": "SHIPMENT_DELAY_RISK",
+      "class": "judgment",
+      "miner_count": 16,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 52,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M06 Resources & Agriculture",
+        "M08 Commodities"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "SKU_IN_STOCK_GENERAL",
+      "family": "SKU_IN_STOCK",
+      "class": "judgment",
+      "miner_count": 17,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 22,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M07 Consumer Platform",
+        "M15 Consumer Automation"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "SOCIAL_BOT_DETECTION_GENERAL",
+      "family": "SOCIAL_BOT_DETECTION",
+      "class": "judgment",
+      "miner_count": 17,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 205,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M07 Consumer Platform"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "TEXT_AUTHENTICITY_CHECK_GENERAL",
+      "family": "TEXT_AUTHENTICITY_CHECK",
+      "class": "judgment",
+      "miner_count": 20,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 31,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M07 Consumer Platform"
+      ],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "TRANSACTION_RISK_GENERAL",
+      "family": "TRANSACTION_RISK",
+      "class": "judgment",
+      "miner_count": 19,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 99,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M01 Exchange",
+        "M02 Stablecoin",
+        "M14 Web3 & DeFi"
+      ],
+      "quorum_unblocked_by_us": true
+    },
+    {
+      "intent_id": "URL_SAFE_GENERAL",
+      "family": "URL_SAFE",
+      "class": "judgment",
+      "miner_count": 21,
+      "submitters": 5,
+      "eligible_submitters": 5,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 485,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M07 Consumer Platform"
+      ],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "VESSEL_TELEMETRY_VERIFY_GENERAL",
+      "family": "VESSEL_TELEMETRY_VERIFY",
+      "class": "judgment",
+      "miner_count": 19,
+      "submitters": 5,
+      "eligible_submitters": 5,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 83,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 1,
+      "truth_source_eligible": 1,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M05 Conflict Intelligence",
+        "M08 Commodities"
+      ],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "WAREHOUSE_INVENTORY_GENERAL",
+      "family": "WAREHOUSE_INVENTORY",
+      "class": "judgment",
+      "miner_count": 17,
+      "submitters": 3,
+      "eligible_submitters": 3,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 227,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 6
+      },
+      "missions": [
+        "M06 Resources & Agriculture",
+        "M08 Commodities"
+      ],
+      "quorum_unblocked_by_us": true
+    }
+  ],
+  "remaining_blockers_2_of_3": [
+    {
+      "intent_id": "CHATBOT_CONVERSATION_GENERAL",
+      "family": "CHATBOT_CONVERSATION",
+      "class": "judgment",
+      "miner_count": 16,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 176,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "CHAT_COMPLETION_GENERAL",
+      "family": "CHAT_COMPLETION",
+      "class": "judgment",
+      "miner_count": 19,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 90,
+      "snapshot_activation_epoch": 8,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "CODE_GENERATION_GENERAL",
+      "family": "CODE_GENERATION",
+      "class": "judgment",
+      "miner_count": 14,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 199,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "CONTENT_EXTRACTION_GENERAL",
+      "family": "CONTENT_EXTRACTION",
+      "class": "judgment",
+      "miner_count": 23,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 224,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "GRAMMAR_SPELL_CHECK_GENERAL",
+      "family": "GRAMMAR_SPELL_CHECK",
+      "class": "judgment",
+      "miner_count": 19,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 166,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "IMAGE_CAPTIONING_GENERAL",
+      "family": "IMAGE_CAPTIONING",
+      "class": "judgment",
+      "miner_count": 15,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 199,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "PLAGIARISM_DETECTION_GENERAL",
+      "family": "PLAGIARISM_DETECTION",
+      "class": "judgment",
+      "miner_count": 17,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 199,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "TEXT_AUTHENTICITY_CHECK_GENERAL",
+      "family": "TEXT_AUTHENTICITY_CHECK",
+      "class": "judgment",
+      "miner_count": 20,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 31,
+      "snapshot_activation_epoch": 70,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": {
+        "total": 6,
+        "admitted": 0,
+        "eligible": 6,
+        "rejected": 0,
+        "attested": 0
+      },
+      "missions": [
+        "M07 Consumer Platform"
+      ],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "TEXT_CLASSIFICATION_GENERAL",
+      "family": "TEXT_CLASSIFICATION",
+      "class": "judgment",
+      "miner_count": 22,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 224,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    },
+    {
+      "intent_id": "TWITTER_SEARCH_GENERAL",
+      "family": "TWITTER_SEARCH",
+      "class": "judgment",
+      "miner_count": 14,
+      "submitters": 2,
+      "eligible_submitters": 2,
+      "min_submitters": 3,
+      "admitted_rows": 0,
+      "eligible_rows": 75,
+      "snapshot_activation_epoch": 0,
+      "truth_source_submitters": 0,
+      "truth_source_eligible": 0,
+      "truth_source_needed": false,
+      "current_epoch": 70,
+      "active_adapter_id": null,
+      "my_contribution": null,
+      "missions": [],
+      "quorum_unblocked_by_us": false
+    }
+  ]
+}
